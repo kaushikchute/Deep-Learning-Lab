@@ -13,6 +13,14 @@ This repository contains all Deep Learning lab assignments implemented using Pyt
 
 📁 Folder: Lab-1-Neural-Network-From-Scratch
 
+
+### 🔹 Lab 2: NLP Text Classification
+- Implemented text classification using deep learning techniques  
+- Preprocessing of text data (tokenization, embeddings)  
+- Model training and evaluation for classification tasks  
+- 📁 Folder: [Lab-2-NLP-Text-Classification](./Lab-2-NLP-Text-Classification)
+
+
 ---
 
 ## ⚙️ Technologies Used
