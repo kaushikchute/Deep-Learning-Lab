@@ -21,10 +21,10 @@ This repository contains all Deep Learning lab assignments implemented using Pyt
 - 📁 Folder: [Lab-2-NLP-Text-Classification](./Lab-2-NLP-Text-Classification)
 
 
-🔹 Lab 3: YOLO Model
-Implemented object detection using YOLOv8
+###🔹 Lab 3: YOLO Model
+- Implemented object detection using YOLOv8
 
-Includes report (Report1.pdf), sample images, and pretrained weights (tracked via Git LFS)
+- Includes report (Report1.pdf), sample images, and pretrained weights (tracked via Git LFS)
 
 ⚠️ Note: YOLO .pt files are large and stored with Git LFS. If quota is exceeded, download official weights from the Ultralytics YOLOv8 repository (github.com in Bing).
 📁 Folder: Lab-3-YOLO-Model
