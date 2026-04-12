@@ -21,19 +21,27 @@ This repository contains all Deep Learning lab assignments implemented using Pyt
 - 📁 Folder: [Lab-2-NLP-Text-Classification](./Lab-2-NLP-Text-Classification)
 
 
----
+🔹 Lab 3: YOLO Model
+Implemented object detection using YOLOv8
 
-## ⚙️ Technologies Used
-- Python
-- NumPy
-- Matplotlib
+Includes report (Report1.pdf), sample images, and pretrained weights (tracked via Git LFS)
 
----
+⚠️ Note: YOLO .pt files are large and stored with Git LFS. If quota is exceeded, download official weights from the Ultralytics YOLOv8 repository (github.com in Bing).
+📁 Folder: Lab-3-YOLO-Model
 
-## 🎯 Objective
-To understand the internal working of neural networks by implementing them without using deep learning libraries.
+⚙️ Technologies Used
+Python
 
----
+NumPy
+
+Matplotlib
+
+PyTorch
+
+Ultralytics YOLOv8
+
+🎯 Objective
+To understand the internal working of neural networks and deep learning models by implementing them across different domains — from scratch, in NLP, and in computer vision.
 
 ## 📌 Author
 Kaushik Chute
